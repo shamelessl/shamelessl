@@ -2,10 +2,8 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
-  <img alt="Stepan Kuzmin — Backend, systems & fullstack engineer" src="assets/hero-light.png" width="100%">
+  <img alt="Hello, I am Stepan, better known as shamelessl. Backend, Systems & AI Engineer building reliable services, desktop & browser automation, and low-latency network software." src="assets/hero-light.png" width="100%">
 </picture>
-
-<br><br>
 
 <a href="https://github.com/shamelessl"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/GitHub.svg?variant=secondary&font=geist&logo=github&mode=dark"><img alt="GitHub" src="https://shieldcn.dev/badge/GitHub.svg?variant=secondary&font=geist&logo=github&mode=light"></picture></a>
 <a href="https://github.com/shamelessl/engineering-samples"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Engineering%20Samples.svg?variant=secondary&font=geist&logo=python&mode=dark"><img alt="Engineering Samples" src="https://shieldcn.dev/badge/Engineering%20Samples.svg?variant=secondary&font=geist&logo=python&mode=light"></picture></a>
@@ -16,46 +14,47 @@
 
 <br>
 
-## VelaVPN &amp; Agent Systems <sub><sup>2026</sup></sub>
+## 💼 Work
 
 <table>
   <tr>
-    <td width="52%" valign="top">
-      <img src="assets/vela-vpn.png" alt="VelaVPN Windows client">
-    </td>
+    <td width="52%" valign="top"><img src="assets/vela-vpn.png" alt="VelaVPN"></td>
     <td width="48%" valign="top">
       <h3>VelaVPN</h3>
-      <p><sub>2026 · Python · Rust · Go · C#</sub></p>
-      <p>Full-stack VPN platform with a custom Windows desktop client (WebView2, <code>mihomo</code>, Wintun), Python stdlib covert control-plane (JSON, Covert SVG, RFC&nbsp;8484 DoH), Rust edge accelerator, and Go VPS node agent.</p>
-      <p>Features smart split-tunneling (RU sites, games, voice calls, torrents, custom <code>.exe</code> rules), per-app server pinning, built-in DPI bypass without VPN + Tor mode, kill-switch, pre-logon autostart, and 1-click diagnostics.</p>
+      <p><sub>2026</sub></p>
+      <p>Full-stack VPN platform across Python, Rust, Go, and C#: covert control-plane (JSON, Covert SVG, DoH), Rust edge accelerator, Go VPS agent, and Windows client with smart split-tunneling, DPI bypass, Tor, and kill-switch.</p>
     </td>
   </tr>
 </table>
+
+### Agent Tooling <sub><sup>2026</sup></sub>
+
+Two MCP tools for browser and desktop automation.
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <img src="assets/mcp-browser.png" alt="MCP Browser">
-      <p><b>MCP Browser</b> <sub>2026</sub><br>Real visible Chromium/Electron browser for AI agents over MCP: persistent session profiles, one-click Chrome cookie/password/bookmark import, 37 browser actions with AX-snapshot deltas, iframe &amp; dialog handling, and native confirmation gates.</p>
+      <p><b>MCP Browser</b><br>Visible Chromium browser for AI agents: persistent sessions, one-click Chrome import, 37 actions, and native approval gates.</p>
     </td>
     <td width="50%" valign="top">
       <img src="assets/agent-desktop.png" alt="Agent Desktop">
-      <p><b>Agent Desktop</b> <sub>2026</sub><br>Persistent Rust Win32 UIA daemon and Freefall batch DSL over MCP. Delivers ~0.9&nbsp;ms window enumeration, single-pass <code>IUIAutomationCacheRequest</code> + dual-monitor GDI capture in 25–80&nbsp;ms, and hybrid UIA / <code>SendInput</code> control with zero external npm dependencies.</p>
+      <p><b>Agent Desktop</b><br>Persistent Rust Win32 UIA daemon and Freefall batch DSL: ~0.9&nbsp;ms window list and 25–80&nbsp;ms dual-monitor capture.</p>
     </td>
   </tr>
 </table>
 
-## Product &amp; Applied AI <sub><sup>2026</sup></sub>
+### Product &amp; Applied AI <sub><sup>2026</sup></sub>
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <img src="assets/artem-crm.png" alt="Artem CRM">
-      <p><b>Artem CRM</b><br>Sales and operations CRM for modular housing built on Fastify, TypeScript, and React. Includes an attention inbox for missed calls and stale leads, call logs, deal queues, and Telphin / Avito / Meta webhook integrations.</p>
+      <p><b>Artem CRM</b><br>Sales &amp; operations CRM for modular housing on Fastify, TypeScript, and React with attention inbox, call logs, and webhooks.</p>
     </td>
     <td width="50%" valign="top">
       <img src="assets/horus.png" alt="Horus">
-      <p><b>Horus</b><br>Personal handwriting synthesizer and AI page layout engine with a local Python backend and browser workspace. Generates realistic pen strokes, character variants, joins, and structured notebook sheets ready for vector plotters.</p>
+      <p><b>Horus</b><br>Personal handwriting synthesizer and AI page layout engine with a local Python backend and vector plotter export.</p>
     </td>
   </tr>
 </table>
@@ -65,72 +64,51 @@
     <td width="52%" valign="top"><img src="assets/studygram.png" alt="Studygram"></td>
     <td width="48%" valign="top">
       <h3>Studygram</h3>
-      <p><sub>2026 · Telegram Mini App · University</sub></p>
-      <p>Mobile-first student workspace inside Telegram: live class timetable with break countdowns and subgroup filtering, shared homework tracking, teacher queue ordering per subgroup, and versioned group-switch guards against stale-tab writes.</p>
-    </td>
-  </tr>
-</table>
-
-<br>
-
-## Open Source
-
-<table>
-  <tr>
-    <td width="34%" valign="top">
-      <a href="https://github.com/shamelessl/engineering-samples"><b>engineering-samples</b></a>
-      <a href="https://github.com/shamelessl/engineering-samples/stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/stars/shamelessl/engineering-samples.svg?variant=secondary&font=geist&size=xs&mode=dark"><img alt="engineering-samples stars" src="https://shieldcn.dev/github/stars/shamelessl/engineering-samples.svg?variant=secondary&font=geist&size=xs&mode=light"></picture></a>
-      <br><sub>Python · SQLite WAL · TypeScript · CI</sub>
-    </td>
-    <td width="66%" valign="top">
-      11 runnable architectural labs with invariant tests (verified via <code>python check.py</code> in GitHub Actions):
-      <a href="https://github.com/shamelessl/engineering-samples/tree/main/payments">payment outbox reconciliation</a>,
-      <a href="https://github.com/shamelessl/engineering-samples/tree/main/data">SCD2 historical pricing</a>,
-      <a href="https://github.com/shamelessl/engineering-samples/tree/main/forms">optimistic concurrency &amp; draft preservation</a>,
-      <a href="https://github.com/shamelessl/engineering-samples/tree/main/crm">idempotent CRM batch replay</a>,
-      <a href="https://github.com/shamelessl/engineering-samples/tree/main/rag">RAG citation verification</a>, and
-      <a href="https://github.com/shamelessl/engineering-samples/tree/main/ipc">Electron IPC contract checks</a>.
-    </td>
-  </tr>
-  <tr>
-    <td width="34%" valign="top">
-      <a href="https://github.com/shamelessl/itsm-business-card"><b>itsm-business-card</b></a>
-      <a href="https://github.com/shamelessl/itsm-business-card/stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/stars/shamelessl/itsm-business-card.svg?variant=secondary&font=geist&size=xs&mode=dark"><img alt="itsm-business-card stars" src="https://shieldcn.dev/github/stars/shamelessl/itsm-business-card.svg?variant=secondary&font=geist&size=xs&mode=light"></picture></a>
-      <br><sub>TypeScript · NestJS · Prisma · PostgreSQL</sub>
-    </td>
-    <td width="66%" valign="top">
-      GraphQL service on NestJS, Apollo, Prisma, and PostgreSQL with single-SQL <code>join</code> loading, idempotent seeding, query complexity &amp; CSRF guards, Docker Compose, and isolated-schema E2E tests.
-    </td>
-  </tr>
-  <tr>
-    <td width="34%" valign="top">
-      <a href="https://github.com/shamelessl/green-api-max-chat-test"><b>green-api-max-chat-test</b></a>
-      <a href="https://github.com/shamelessl/green-api-max-chat-test/stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/stars/shamelessl/green-api-max-chat-test.svg?variant=secondary&font=geist&size=xs&mode=dark"><img alt="green-api-max-chat-test stars" src="https://shieldcn.dev/github/stars/shamelessl/green-api-max-chat-test.svg?variant=secondary&font=geist&size=xs&mode=light"></picture></a>
-      <br><sub>TypeScript · React · Vite · Node.js</sub>
-    </td>
-    <td width="66%" valign="top">
-      React + TypeScript client and Node.js proxy for MAX messenger integration over GREEN-API HTTP notification queues, with serialized polling, in-memory credentials, and local mock server tests.
+      <p><sub>2026 · Telegram Mini App</sub></p>
+      <p>Mobile-first student workspace inside Telegram: live timetable with break countdowns and subgroup filtering, shared homework tracking, and versioned group-switch guards.</p>
     </td>
   </tr>
 </table>
 
 <details>
-<summary><b>More engineering systems</b> <sub>Production &amp; internal work</sub></summary>
+<summary><b>Also in the open</b> <sub>Public repositories</sub></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td><a href="https://github.com/shamelessl/engineering-samples"><b>engineering-samples</b></a> <a href="https://github.com/shamelessl/engineering-samples/stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/stars/shamelessl/engineering-samples.svg?variant=secondary&font=geist&size=xs&mode=dark"><img alt="engineering-samples stars" src="https://shieldcn.dev/github/stars/shamelessl/engineering-samples.svg?variant=secondary&font=geist&size=xs&mode=light"></picture></a></td>
+    <td>11 runnable backend &amp; data invariant labs with CI tests (<a href="https://github.com/shamelessl/engineering-samples/tree/main/payments">payments</a>, <a href="https://github.com/shamelessl/engineering-samples/tree/main/data">SCD2</a>, <a href="https://github.com/shamelessl/engineering-samples/tree/main/forms">concurrency</a>, <a href="https://github.com/shamelessl/engineering-samples/tree/main/rag">RAG</a>, <a href="https://github.com/shamelessl/engineering-samples/tree/main/ipc">IPC</a>)</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/shamelessl/itsm-business-card"><b>itsm-business-card</b></a> <a href="https://github.com/shamelessl/itsm-business-card/stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/stars/shamelessl/itsm-business-card.svg?variant=secondary&font=geist&size=xs&mode=dark"><img alt="itsm-business-card stars" src="https://shieldcn.dev/github/stars/shamelessl/itsm-business-card.svg?variant=secondary&font=geist&size=xs&mode=light"></picture></a></td>
+    <td>NestJS + Apollo GraphQL + Prisma + PostgreSQL service with single-SQL join loading and E2E tests</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/shamelessl/green-api-max-chat-test"><b>green-api-max-chat-test</b></a> <a href="https://github.com/shamelessl/green-api-max-chat-test/stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/stars/shamelessl/green-api-max-chat-test.svg?variant=secondary&font=geist&size=xs&mode=dark"><img alt="green-api-max-chat-test stars" src="https://shieldcn.dev/github/stars/shamelessl/green-api-max-chat-test.svg?variant=secondary&font=geist&size=xs&mode=light"></picture></a></td>
+    <td>TypeScript + React client and Node.js proxy for MAX messenger over GREEN-API queues</td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>Production &amp; internal systems</b></summary>
 
 <br>
 
 <table>
   <tr>
     <td><b>Virex</b></td>
-    <td>Web video render studio with chunked resumable uploads, lease-bound worker heartbeats, and <code>ffprobe</code> output verification.</td>
+    <td>Web video render studio with chunked resumable uploads, lease-bound worker heartbeats, and <code>ffprobe</code> verification.</td>
   </tr>
   <tr>
     <td><b>INDUORA &amp; 1C / Bitrix24 Sync</b></td>
-    <td>PostgreSQL-backed operational accounting &amp; task board with row-level limit locks, versioned cancellations, and idempotent batch sync across 10k+ records.</td>
+    <td>PostgreSQL operational accounting &amp; task board with row-level locks, versioned cancellations, and idempotent batch sync across 10k+ records.</td>
   </tr>
   <tr>
     <td><b>Clinic RAG &amp; Industrial OCR</b></td>
-    <td>Regulation QA (91% Recall@5, 132/150 QA-verified answers) and document OCR fine-tuned on 60k pages/month (character error rate reduced from 19.4% to 10.6%).</td>
+    <td>Regulation QA (91% Recall@5, 132/150 QA-verified) and document OCR fine-tuned on 60k pages/month (19.4% → 10.6% CER).</td>
   </tr>
 </table>
 
@@ -138,7 +116,7 @@
 
 <br>
 
-## Stack
+## 🛠 Stack
 
 <table>
   <tr>
