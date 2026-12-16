@@ -39,20 +39,39 @@
       <p><b>Artem CRM</b><br>Sales and operations CRM for modular housing: call queues, attention inbox, deal pipeline, and webhook integrations built on Fastify, TypeScript, and React.</p>
     </td>
   </tr>
-</table>
-
-<table>
   <tr>
-    <td width="52%" valign="top">
+    <td width="50%" valign="top">
       <img src="assets/studygram.png" alt="Studygram">
+      <p><b>Studygram</b><br>Telegram Mini App for university students: live timetable with countdowns and subgroup filtering, shared homework tracking, and group coordination.</p>
     </td>
-    <td width="48%" valign="top">
-      <h3>Studygram</h3>
-      <p><sub>Telegram Mini App · University</sub></p>
-      <p>Mobile-first student workspace inside Telegram: live class schedule with countdowns, breaks, and subgroup filtering, shared homework tracking, and group coordination.</p>
+    <td width="50%" valign="top">
+      <img src="assets/horus.png" alt="Horus">
+      <p><b>Horus</b><br>Personal handwriting plotter and AI page layout engine: local Python backend, browser workspace, realistic stroke variants, and vector export.</p>
     </td>
   </tr>
 </table>
+
+<details>
+<summary><b>More engineering systems</b> <sub>Production &amp; internal work</sub></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td><b>Virex</b></td>
+    <td>Web video render studio with chunked resumable uploads, lease-bound worker heartbeats, and <code>ffprobe</code> output verification.</td>
+  </tr>
+  <tr>
+    <td><b>INDUORA &amp; 1C / Bitrix24 Sync</b></td>
+    <td>PostgreSQL-backed operational accounting &amp; task board with row-level limit locks, versioned cancellations, and idempotent batch sync.</td>
+  </tr>
+  <tr>
+    <td><b>Clinic RAG &amp; Industrial OCR</b></td>
+    <td>Regulation QA (91% Recall@5) and document OCR fine-tuned on 60k pages/month (reducing character error rate from 19.4% to 10.6%).</td>
+  </tr>
+</table>
+
+</details>
 
 <br>
 
