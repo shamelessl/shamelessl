@@ -16,15 +16,18 @@
 
 <br>
 
-## Agent Infrastructure &amp; Systems <sub><sup>2026</sup></sub>
+## VelaVPN &amp; Agent Systems <sub><sup>2026</sup></sub>
 
 <table>
   <tr>
-    <td width="52%" valign="top"><img src="assets/mcp-browser.png" alt="MCP Browser"></td>
+    <td width="52%" valign="top">
+      <img src="assets/vela-vpn.png" alt="VelaVPN Windows client">
+    </td>
     <td width="48%" valign="top">
-      <h3>MCP Browser</h3>
-      <p><sub>2026 · Chromium / Electron · MCP</sub></p>
-      <p>Real visible Chromium browser for AI agents over MCP: persistent session profiles, one-click Chrome cookie/password/bookmark import, 37 browser actions with AX-snapshot deltas, iframe &amp; dialog handling, and native confirmation gates for irreversible actions.</p>
+      <h3>VelaVPN</h3>
+      <p><sub>2026 · Python · Rust · Go · C#</sub></p>
+      <p>Full-stack VPN platform with a custom Windows desktop client (WebView2, <code>mihomo</code>, Wintun), Python stdlib covert control-plane (JSON, Covert SVG, RFC&nbsp;8484 DoH), Rust edge accelerator, and Go VPS node agent.</p>
+      <p>Features smart split-tunneling (RU sites, games, voice calls, torrents, custom <code>.exe</code> rules), per-app server pinning, built-in DPI bypass without VPN + Tor mode, kill-switch, pre-logon autostart, and 1-click diagnostics.</p>
     </td>
   </tr>
 </table>
@@ -32,12 +35,12 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/agent-desktop.png" alt="Agent Desktop">
-      <p><b>Agent Desktop</b> <sub>2026</sub><br>Persistent Rust Win32 UIA daemon and Freefall batch DSL over MCP. Delivers ~0.9&nbsp;ms window enumeration, single-pass <code>IUIAutomationCacheRequest</code> + dual-monitor GDI capture in 25–80&nbsp;ms, and hybrid UIA / <code>SendInput</code> control with zero external npm dependencies.</p>
+      <img src="assets/mcp-browser.png" alt="MCP Browser">
+      <p><b>MCP Browser</b> <sub>2026</sub><br>Real visible Chromium/Electron browser for AI agents over MCP: persistent session profiles, one-click Chrome cookie/password/bookmark import, 37 browser actions with AX-snapshot deltas, iframe &amp; dialog handling, and native confirmation gates.</p>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/vela-vpn.png" alt="VelaVPN">
-      <p><b>VelaVPN</b> <sub>2026</sub><br>Full-stack VPN platform across four runtimes: a Python stdlib covert control-plane (JSON, Covert SVG, RFC&nbsp;8484 DoH), a Rust edge accelerator, a lightweight Go VPS node agent, and a signed C# Windows desktop client bundling <code>mihomo</code>, Wintun, and WebView2.</p>
+      <img src="assets/agent-desktop.png" alt="Agent Desktop">
+      <p><b>Agent Desktop</b> <sub>2026</sub><br>Persistent Rust Win32 UIA daemon and Freefall batch DSL over MCP. Delivers ~0.9&nbsp;ms window enumeration, single-pass <code>IUIAutomationCacheRequest</code> + dual-monitor GDI capture in 25–80&nbsp;ms, and hybrid UIA / <code>SendInput</code> control with zero external npm dependencies.</p>
     </td>
   </tr>
 </table>
