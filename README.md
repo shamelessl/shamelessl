@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/gradebook.svg" width="100%" alt="Зачётная книжка. shameless, РТУ МИРЭА, Москва. Проекты: CRM, VelaVPN, Хорус, MCP Browser, Studygram, agent-desktop.">
+<img src="assets/gradebook.svg" width="100%" alt="Зачётная книжка. shameless, Москва. Проекты: CRM, VelaVPN, Хорус, MCP Browser, Studygram, agent-desktop.">
 
 <a href="https://t.me/ocniligo"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Telegram.svg?variant=secondary&font=geist&logo=telegram&mode=dark"><img alt="Telegram" src="https://shieldcn.dev/badge/Telegram.svg?variant=secondary&font=geist&logo=telegram&mode=light"></picture></a>
 <a href="https://drive.google.com/file/d/190evRut3d3Qg3h5WDPJzknQTvE7x60M-/view"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/%D0%9F%D0%BE%D1%80%D1%82%D1%84%D0%BE%D0%BB%D0%B8%D0%BE.svg?variant=secondary&font=geist&logo=googledrive&mode=dark"><img alt="Портфолио" src="https://shieldcn.dev/badge/%D0%9F%D0%BE%D1%80%D1%82%D1%84%D0%BE%D0%BB%D0%B8%D0%BE.svg?variant=secondary&font=geist&logo=googledrive&mode=light"></picture></a>
@@ -8,7 +8,7 @@
 
 </div>
 
-Пишу сервисы на Python и TypeScript, делаю приложения под Windows и инструменты для ИИ-агентов. Живу в Москве, учусь в РТУ МИРЭА, работаю удалённо. Записи в зачётке сделаны моим почерком: линии посчитал Хорус, мой пишущий плоттер.
+Пишу сервисы на Python и TypeScript, делаю приложения под Windows и инструменты для ИИ-агентов. Живу в Москве, работаю удалённо. Записи в зачётке сделаны моим почерком: линии посчитал Хорус, мой пишущий плоттер.
 
 ## Проекты
 
