@@ -1,20 +1,56 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shamelessl/shamelessl/main/assets/hero-dark.png">
-  <img alt="Hello, I am Stepan, better known as shamelessl. Backend, Systems & AI Engineer building reliable services, desktop & browser automation, and low-latency network software." src="https://raw.githubusercontent.com/shamelessl/shamelessl/main/assets/hero-light.png" width="100%">
-</picture>
+<img src="assets/gradebook.svg" width="100%" alt="Зачётная книжка. shameless, РТУ МИРЭА, Москва. Проекты: CRM, VelaVPN, Хорус, MCP Browser, Studygram, agent-desktop.">
 
-<a href="https://github.com/shamelessl"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/GitHub.svg?variant=secondary&font=geist&logo=github&mode=dark"><img alt="GitHub" src="https://shieldcn.dev/badge/GitHub.svg?variant=secondary&font=geist&logo=github&mode=light"></picture></a>
-<a href="https://github.com/shamelessl/engineering-samples"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Engineering%20Samples.svg?variant=secondary&font=geist&logo=python&mode=dark"><img alt="Engineering Samples" src="https://shieldcn.dev/badge/Engineering%20Samples.svg?variant=secondary&font=geist&logo=python&mode=light"></picture></a>
-<a href="https://github.com/shamelessl/itsm-business-card"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/GraphQL%20Service.svg?variant=secondary&font=geist&logo=graphql&mode=dark"><img alt="GraphQL Service" src="https://shieldcn.dev/badge/GraphQL%20Service.svg?variant=secondary&font=geist&logo=graphql&mode=light"></picture></a>
-<a href="https://github.com/shamelessl/green-api-max-chat-test"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/GREEN-API%20Client.svg?variant=secondary&font=geist&logo=typescript&mode=dark"><img alt="GREEN-API Client" src="https://shieldcn.dev/badge/GREEN-API%20Client.svg?variant=secondary&font=geist&logo=typescript&mode=light"></picture></a>
+<a href="https://t.me/ocniligo"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Telegram.svg?variant=secondary&font=geist&logo=telegram&mode=dark"><img alt="Telegram" src="https://shieldcn.dev/badge/Telegram.svg?variant=secondary&font=geist&logo=telegram&mode=light"></picture></a>
+<a href="https://drive.google.com/file/d/190evRut3d3Qg3h5WDPJzknQTvE7x60M-/view"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/%D0%9F%D0%BE%D1%80%D1%82%D1%84%D0%BE%D0%BB%D0%B8%D0%BE.svg?variant=secondary&font=geist&logo=googledrive&mode=dark"><img alt="Портфолио" src="https://shieldcn.dev/badge/%D0%9F%D0%BE%D1%80%D1%82%D1%84%D0%BE%D0%BB%D0%B8%D0%BE.svg?variant=secondary&font=geist&logo=googledrive&mode=light"></picture></a>
+<a href="https://github.com/shamelessl/engineering-samples"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D1%8B%20%D1%81%20%D1%82%D0%B5%D1%81%D1%82%D0%B0%D0%BC%D0%B8.svg?variant=secondary&font=geist&logo=python&mode=dark"><img alt="Примеры с тестами" src="https://shieldcn.dev/badge/%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D1%8B%20%D1%81%20%D1%82%D0%B5%D1%81%D1%82%D0%B0%D0%BC%D0%B8.svg?variant=secondary&font=geist&logo=python&mode=light"></picture></a>
 
 </div>
 
-Меня зовут Степан Кузьмин. Пишу сервисы на Python и TypeScript. Ещё занимаюсь приложениями под Windows и иногда восстанавливаю поведение программ по готовой сборке.
+Пишу сервисы на Python и TypeScript, делаю приложения под Windows и инструменты для ИИ-агентов. Живу в Москве, учусь в РТУ МИРЭА, работаю удалённо. Записи в зачётке сделаны моим почерком: линии посчитал Хорус, мой пишущий плоттер.
 
-В CRM для отдела продаж у меня был такой вопрос. Если менеджер перезвонил, а клиент трубку не взял, можно убирать пропущенный звонок из очереди? Я оставил его там. Есть ещё один случай. Разговор начался **до** пропущенного, а закончился **после**. Если смотреть только на время окончания, получается, что клиенту уже перезвонили.
+## Проекты
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/crm.png" alt="CRM для отдела продаж">
+      <p><b>CRM для отдела продаж</b><br>Свёл заявки с сайта и Авито, переписку и звонки в одну карточку. Если после передачи клиента другой менеджер уже успел сделать запись, просто вернуть всё назад нельзя.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/velavpn.png" alt="VelaVPN">
+      <p><b>VelaVPN</b><br>Клиент для Windows, серверная часть и агент на узлах. Российские сайты и выбранные игры идут напрямую, остальное через VPN.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/horus.png" alt="Хорус">
+      <p><b>Хорус</b><br>Плоттер пишет ручкой в тетради. По фотографии определяю, как повёрнут лист. Отдельно проверяю, чтобы перо поднялось, даже если во время настройки закрыли вкладку.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/mcp-browser.png" alt="MCP Browser">
+      <p><b>MCP Browser</b><br>Браузер для ИИ-агентов. Дорабатывал восстановление вкладок и обработку обрывов. Если связь пропала сразу после клика, агенту нужно сначала выяснить, принял ли сайт форму.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/studygram.png" alt="Studygram">
+      <p><b>Studygram</b><br>Придумал сервис для студентов и веду основную разработку. С чётностью недель вышло интересно. По старому расписанию оба способа расчёта совпали на всех 27 неделях, а в новом семестре разошлись в первый же день.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/agent-desktop.png" alt="agent-desktop">
+      <p><b>agent-desktop</b><br>Даёт ИИ-агенту мышь, клавиатуру и окна Windows. Может работать в фоне, не забирая курсор у человека.</p>
+    </td>
+  </tr>
+</table>
+
+## Ещё из опыта
+
+- В видеостудии Virex после сбоя загрузки обрезаю недописанный файл до последней подтверждённой позиции. Исходник не приходится загружать с самого начала.
+- В INDUORA проверял, что при ошибке между списанием и приходом остатки на обоих складах остаются прежними. [Пример перемещения](https://github.com/shamelessl/engineering-samples/blob/main/inventory/transfer.md)
+- Для OCR дообучал модель на 18 тысячах размеченных строк. Через сервис проходило около 60 тысяч страниц в месяц.
+- При восстановлении клиентского приложения сравнивал заново скомпилированный Python с поставкой. У функции могут совпасть все байты инструкций, хотя обработчик исключения потерян. Поэтому отдельно сверял таблицы исключений.
 
 ## Что можно проверить самому
 
@@ -26,45 +62,42 @@
 
 Это небольшие примеры на тестовых данных. Собрал их в [engineering-samples](https://github.com/shamelessl/engineering-samples). В каждом можно поменять условие и посмотреть, что сломается.
 
-## Мои проекты
+## Открытый код
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="https://raw.githubusercontent.com/shamelessl/shamelessl/main/assets/artem-crm.png" alt="Карточка клиента в CRM отдела продаж">
-      <p><b>CRM для отдела продаж модульных домов</b><br>Свёл заявки с сайта и Авито, переписку и звонки в одну карточку. Если после передачи клиента другой менеджер уже успел сделать запись, просто вернуть всё назад нельзя.</p>
+      <a href="https://github.com/shamelessl/graphql-profile-api"><img src="assets/profile-api.png" alt="Profile API"></a>
+      <p><b><a href="https://github.com/shamelessl/graphql-profile-api">Profile API</a></b><br>Карточка разработчика через GraphQL. PostgreSQL отдаёт её со всеми списками одним запросом, миграции и начальные данные ставятся при запуске.</p>
     </td>
     <td width="50%" valign="top">
-      <img src="https://raw.githubusercontent.com/shamelessl/shamelessl/main/assets/horus.png" alt="Интерфейс управления плоттером Хорус">
-      <p><b>Хорус</b><br>Плоттер пишет ручкой в тетради. По фотографии определяю, как повёрнут лист. Отдельно проверяю, чтобы перо поднялось, даже если во время настройки закрыли вкладку.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://raw.githubusercontent.com/shamelessl/shamelessl/main/assets/mcp-browser.png" alt="Браузер и панель управления доступом">
-      <p><b>MCP Browser</b><br>Браузер для ИИ-агентов. Дорабатывал восстановление вкладок и обработку обрывов. Если связь пропала сразу после клика, агенту нужно сначала выяснить, принял ли сайт форму.</p>
-    </td>
-    <td width="50%" valign="top">
-      <img src="https://raw.githubusercontent.com/shamelessl/shamelessl/main/assets/studygram.png" alt="Расписание в мини-приложении для студентов">
-      <p><b>Studygram</b><br>Придумал сервис для студентов и веду основную разработку. С чётностью недель вышло интересно. По старому расписанию оба способа расчёта совпали на всех 27 неделях, а в новом семестре разошлись в первый же день.</p>
+      <a href="https://github.com/shamelessl/max-chat-client"><img src="assets/max-chat.png" alt="MAX Chat"></a>
+      <p><b><a href="https://github.com/shamelessl/max-chat-client">MAX Chat</a></b><br>Чат на React и Node.js. В тестах можно проследить, когда сервер забирает уведомление, сохраняет сообщение и подтверждает получение.</p>
     </td>
   </tr>
 </table>
 
-## Ещё два открытых проекта
+## Стек
 
-[Визитка на NestJS, GraphQL и PostgreSQL](https://github.com/shamelessl/itsm-business-card). При первом запуске сервис добавляет стартовые данные. Проверяю, что после перезапуска ручные правки остаются на месте.
-
-[Чат на React и Node.js](https://github.com/shamelessl/green-api-max-chat-test). Прототип для MAX через GREEN-API. В тестах можно проследить, когда сервер забирает уведомление, сохраняет сообщение в памяти и подтверждает получение.
-
-<details>
-<summary>Другие задачи, про которые могу рассказать</summary>
-
-- В видеостудии Virex после сбоя загрузки обрезаю недописанный файл до последней подтверждённой позиции. Исходник не приходится загружать с самого начала.
-- В INDUORA проверял, что при ошибке между списанием и приходом остатки на обоих складах остаются прежними. [Пример перемещения](https://github.com/shamelessl/engineering-samples/blob/main/inventory/transfer.md)
-- Для OCR дообучал модель на 18 тысячах размеченных строк. Через сервис проходило около 60 тысяч страниц в месяц.
-- При восстановлении клиентского приложения сравнивал заново скомпилированный Python с поставкой. У функции могут совпасть все байты инструкций, хотя обработчик исключения потерян. Поэтому отдельно сверял таблицы исключений.
-
-</details>
-
-<sub>Москва · РТУ МИРЭА · <a href="https://github.com/shamelessl">@shamelessl</a></sub>
+<table>
+  <tr>
+    <td><b>Языки</b></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Python.svg?variant=secondary&font=geist&logo=python&mode=dark"><img alt="Python" src="https://shieldcn.dev/badge/Python.svg?variant=secondary&font=geist&logo=python&mode=light"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/TypeScript.svg?variant=secondary&font=geist&logo=typescript&mode=dark"><img alt="TypeScript" src="https://shieldcn.dev/badge/TypeScript.svg?variant=secondary&font=geist&logo=typescript&mode=light"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Rust.svg?variant=secondary&font=geist&logo=rust&mode=dark"><img alt="Rust" src="https://shieldcn.dev/badge/Rust.svg?variant=secondary&font=geist&logo=rust&mode=light"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Go.svg?variant=secondary&font=geist&logo=go&mode=dark"><img alt="Go" src="https://shieldcn.dev/badge/Go.svg?variant=secondary&font=geist&logo=go&mode=light"></picture></td>
+  </tr>
+  <tr>
+    <td><b>Серверная часть</b></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/FastAPI.svg?variant=secondary&font=geist&logo=fastapi&mode=dark"><img alt="FastAPI" src="https://shieldcn.dev/badge/FastAPI.svg?variant=secondary&font=geist&logo=fastapi&mode=light"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Node.js.svg?variant=secondary&font=geist&logo=nodedotjs&mode=dark"><img alt="Node.js" src="https://shieldcn.dev/badge/Node.js.svg?variant=secondary&font=geist&logo=nodedotjs&mode=light"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/NestJS.svg?variant=secondary&font=geist&logo=nestjs&mode=dark"><img alt="NestJS" src="https://shieldcn.dev/badge/NestJS.svg?variant=secondary&font=geist&logo=nestjs&mode=light"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/GraphQL.svg?variant=secondary&font=geist&logo=graphql&mode=dark"><img alt="GraphQL" src="https://shieldcn.dev/badge/GraphQL.svg?variant=secondary&font=geist&logo=graphql&mode=light"></picture></td>
+  </tr>
+  <tr>
+    <td><b>Данные</b></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/PostgreSQL.svg?variant=secondary&font=geist&logo=postgresql&mode=dark"><img alt="PostgreSQL" src="https://shieldcn.dev/badge/PostgreSQL.svg?variant=secondary&font=geist&logo=postgresql&mode=light"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/SQLite.svg?variant=secondary&font=geist&logo=sqlite&mode=dark"><img alt="SQLite" src="https://shieldcn.dev/badge/SQLite.svg?variant=secondary&font=geist&logo=sqlite&mode=light"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Prisma.svg?variant=secondary&font=geist&logo=prisma&mode=dark"><img alt="Prisma" src="https://shieldcn.dev/badge/Prisma.svg?variant=secondary&font=geist&logo=prisma&mode=light"></picture></td>
+  </tr>
+  <tr>
+    <td><b>Интерфейсы</b></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/React.svg?variant=secondary&font=geist&logo=react&mode=dark"><img alt="React" src="https://shieldcn.dev/badge/React.svg?variant=secondary&font=geist&logo=react&mode=light"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Telegram%20Mini%20Apps.svg?variant=secondary&font=geist&logo=telegram&mode=dark"><img alt="Telegram Mini Apps" src="https://shieldcn.dev/badge/Telegram%20Mini%20Apps.svg?variant=secondary&font=geist&logo=telegram&mode=light"></picture></td>
+  </tr>
+  <tr>
+    <td><b>Запуск</b></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Docker.svg?variant=secondary&font=geist&logo=docker&mode=dark"><img alt="Docker" src="https://shieldcn.dev/badge/Docker.svg?variant=secondary&font=geist&logo=docker&mode=light"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Linux.svg?variant=secondary&font=geist&logo=linux&mode=dark"><img alt="Linux" src="https://shieldcn.dev/badge/Linux.svg?variant=secondary&font=geist&logo=linux&mode=light"></picture></td>
+  </tr>
+</table>
